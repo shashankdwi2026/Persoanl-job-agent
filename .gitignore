@@ -1,0 +1,7 @@
+config.json
+.env
+data/resume.txt
+reports/
+__pycache__/
+*.pyc
+

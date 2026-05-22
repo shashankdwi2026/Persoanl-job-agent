@@ -1,0 +1,78 @@
+{
+  "candidate": {
+    "name": "Your Name",
+    "location": "Your City, State",
+    "resume_path": "data/resume.txt",
+    "target_titles": [
+      "Data Analyst",
+      "Business Analyst",
+      "Reporting Analyst",
+      "BI Analyst"
+    ],
+    "skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "Python",
+      "data visualization",
+      "dashboarding",
+      "requirements gathering",
+      "stakeholder management"
+    ],
+    "work_authorization": "Add your work authorization here",
+    "salary_min": 0
+  },
+  "search": {
+    "provider": "real",
+    "keywords": [
+      "data analyst",
+      "business analyst"
+    ],
+    "locations": [
+      "United States",
+      "Remote"
+    ],
+    "remote_only": false,
+    "max_results": 50,
+    "posted_within_days": 7
+  },
+  "matching": {
+    "must_have_skills": [
+      "SQL",
+      "Excel"
+    ],
+    "nice_to_have_skills": [
+      "Power BI",
+      "Tableau",
+      "Python"
+    ],
+    "negative_keywords": [
+      "senior director",
+      "principal",
+      "unpaid",
+      "internship"
+    ],
+    "minimum_score": 55
+  },
+  "automation": {
+    "run_time": "09:00",
+    "timezone": "local",
+    "task_name": "PersonalJobAgentDaily"
+  },
+  "http_json_provider": {
+    "endpoint": "",
+    "api_key_env": "JOB_API_KEY",
+    "headers": {},
+    "query_params": {}
+  },
+  "hasdata_indeed_provider": {
+    "enabled": false,
+    "api_key_env": "HASDATA_API_KEY"
+  },
+  "theirstack_provider": {
+    "enabled": false,
+    "api_key_env": "THEIRSTACK_API_KEY",
+    "preview_only": false
+  }
+}
